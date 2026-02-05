@@ -1,0 +1,114 @@
+[
+    {
+        "id": "p001",
+        "interests": [
+            "coding",
+            "problem solving",
+            "web"
+        ],
+        "skills": [
+            "javascript",
+            "react",
+            "html",
+            "css"
+        ],
+        "education_level": "Bachelor",
+        "background": "Computer Science"
+    },
+    {
+        "id": "p002",
+        "interests": [
+            "data",
+            "math",
+            "statistics"
+        ],
+        "skills": [
+            "python",
+            "sql",
+            "pandas",
+            "statistics"
+        ],
+        "education_level": "Master",
+        "background": "Statistics"
+    },
+    {
+        "id": "p003",
+        "interests": [
+            "design",
+            "art",
+            "user experience"
+        ],
+        "skills": [
+            "figma",
+            "sketch",
+            "wireframing",
+            "adobe xd"
+        ],
+        "education_level": "Bachelor",
+        "background": "Design"
+    },
+    {
+        "id": "p004",
+        "interests": [
+            "coding",
+            "backend",
+            "systems"
+        ],
+        "skills": [
+            "java",
+            "spring",
+            "sql",
+            "docker"
+        ],
+        "education_level": "Bachelor",
+        "background": "Information Technology"
+    },
+    {
+        "id": "p005",
+        "interests": [
+            "business",
+            "management",
+            "product"
+        ],
+        "skills": [
+            "agile",
+            "scrum",
+            "communication",
+            "jira"
+        ],
+        "education_level": "MBA",
+        "background": "Business"
+    },
+    {
+        "id": "p006",
+        "interests": [
+            "coding",
+            "web",
+            "frontend"
+        ],
+        "skills": [
+            "javascript",
+            "vue",
+            "html",
+            "css"
+        ],
+        "education_level": "Bachelor",
+        "background": "Computer Science"
+    },
+    {
+        "id": "p007",
+        "interests": [
+            "coding",
+            "web",
+            "react"
+        ],
+        "skills": [
+            "javascript",
+            "react",
+            "redux",
+            "express"
+        ],
+        "education_level": "B.Tech",
+        "background": "Computer Science"
+    }
+]

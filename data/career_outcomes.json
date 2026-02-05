@@ -1,0 +1,44 @@
+[
+    {
+        "profile_id": "p001",
+        "career": "Full Stack Developer",
+        "success_rating": 90,
+        "salary_tier": "High"
+    },
+    {
+        "profile_id": "p002",
+        "career": "Data Scientist",
+        "success_rating": 95,
+        "salary_tier": "Very High"
+    },
+    {
+        "profile_id": "p003",
+        "career": "UX/UI Designer",
+        "success_rating": 85,
+        "salary_tier": "Medium-High"
+    },
+    {
+        "profile_id": "p004",
+        "career": "Backend Developer",
+        "success_rating": 88,
+        "salary_tier": "High"
+    },
+    {
+        "profile_id": "p005",
+        "career": "Product Manager",
+        "success_rating": 92,
+        "salary_tier": "Very High"
+    },
+    {
+        "profile_id": "p006",
+        "career": "Frontend Developer",
+        "success_rating": 80,
+        "salary_tier": "Medium"
+    },
+    {
+        "profile_id": "p007",
+        "career": "Full Stack Developer",
+        "success_rating": 94,
+        "salary_tier": "High"
+    }
+]
